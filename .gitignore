@@ -6,3 +6,4 @@ python/staging/_operate_devices.json
 python/staging/staging_rpc_sender.py
 python/README.md
 python/__pycache__/scada_rpc_sender.cpython-313.pyc
+python/_operate_devices.json.bak2
