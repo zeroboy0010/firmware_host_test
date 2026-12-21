@@ -1,14 +1,1 @@
-python/_operate_devices.json
-python/_operate_devices.json.bak
-python/remove_cooper.py
-python/scada_rpc_sender.py
-python/staging/_operate_devices.json
-python/staging/staging_rpc_sender.py
-python/README.md
-python/__pycache__/scada_rpc_sender.cpython-313.pyc
-python/_operate_devices.json.bak2
-python/staging/__pycache__/staging_rpc_sender.cpython-313.pyc
-python/acr_v1&v2_under_bvc_not_online.json
-python/_operate_devices.json.old
-
-python/logs/
+python/
